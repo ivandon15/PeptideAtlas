@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-10-27T09:55:50.847761+00:00",
-  "dataVersion": "5e38fe7251956219",
+  "publishedAt": "2026-11-03T01:22:17.306634+00:00",
+  "dataVersion": "952a063d8afa1066",
   "records": {
     "targets": [
       {
@@ -143,6 +143,16 @@
           "factor IIa"
         ],
         "description": "直接凝血酶抑制肽。"
+      },
+      {
+        "id": "fcgrt",
+        "name": "FcRn / FCGRT",
+        "aliases": [
+          "FcRn",
+          "FCGRT",
+          "neonatal Fc receptor"
+        ],
+        "description": "新生儿Fc受体；合作公告涉及用于IgG介导自身免疫病的口服大环肽拮抗项目。"
       },
       {
         "id": "gabarap",
@@ -486,6 +496,15 @@
         "description": "肿瘤定位与免疫共刺激双功能肽构建物；不将所有NECTIN4配体误作CD137激动剂。"
       },
       {
+        "id": "tnfsf15",
+        "name": "TL1A / TNFSF15",
+        "aliases": [
+          "TL1A",
+          "TNFSF15"
+        ],
+        "description": "TNF超家族配体；DC-Flow附录H在三聚体TL1A的DcR3结合面开展环肽计算设计。"
+      },
+      {
         "id": "tnik",
         "name": "TNIK",
         "aliases": [
@@ -548,6 +567,12 @@
           "APELLIS PHARMACEUTICALS, INC."
         ],
         "description": "补体肽开发公司；Sobi合作为全身给药范围，眼科全球权利另留。"
+      },
+      {
+        "id": "ascendis-growth",
+        "name": "Ascendis Pharma Growth Disorders A/S",
+        "aliases": [],
+        "description": "Navepegritide / Yuviwel的申报与开发主体；Ascendis集团公司。"
       },
       {
         "id": "ascletis",
@@ -644,6 +669,12 @@
           "基因泰克"
         ],
         "description": "Roche成员公司；多肽发现合作交易主体，不与Roche集团混为单一法律实体。"
+      },
+      {
+        "id": "generian",
+        "name": "Generian Pharmaceuticals",
+        "aliases": [],
+        "description": "UPMC Enterprises投资组合公司；与Processa开展口服大环肽FcRn拮抗项目合作。"
       },
       {
         "id": "gilead",
@@ -1017,6 +1048,20 @@
         "description": "日本大环肽发现及肽药物/放射性偶联物开发公司。"
       },
       {
+        "id": "polypeptide",
+        "name": "PolyPeptide Group AG",
+        "aliases": [],
+        "description": "多肽API开发与制造CDMO；2026年Samsung公开要约标的。"
+      },
+      {
+        "id": "processa",
+        "name": "Processa Pharmaceuticals, Inc.",
+        "aliases": [
+          "PCSA"
+        ],
+        "description": "2026-10-29披露与Generian开展口服大环肽FcRn拮抗项目合作。"
+      },
+      {
         "id": "protagonist",
         "name": "Protagonist Therapeutics",
         "description": "口服肽发现及合作方"
@@ -1042,6 +1087,20 @@
           "罗氏"
         ],
         "description": "Roche集团；Genentech作为独立法律交易主体另列。"
+      },
+      {
+        "id": "samsung-biologics",
+        "name": "Samsung Biologics Co., Ltd.",
+        "aliases": [
+          "三星生物"
+        ],
+        "description": "生物药CDMO；通过全资子公司Samsung Peptide AG提出PolyPeptide收购要约。"
+      },
+      {
+        "id": "samsung-peptide",
+        "name": "Samsung Peptide AG",
+        "aliases": [],
+        "description": "Samsung Biologics的瑞士直属全资子公司，PolyPeptide公开要约正式要约方。"
       },
       {
         "id": "sobi",
@@ -1689,9 +1748,9 @@
         "url": "https://clinicaltrials.gov/study/NCT07821944",
         "kind": "registry",
         "access": "full",
-        "checkedAt": "2026-10-27",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-09-16",
-        "readScope": "已读ClinicalTrials.gov API v2当前完整登记；非历史版本差分，无已发表结果。",
+        "readScope": "ClinicalTrials.gov v2完整登记JSON；最新公开版本2026-11-02；核对状态、实际/预计启动、分期及干预。",
         "disposition": "included",
         "relevanceReason": "分子身份、研究进展与商业合作的公开依据。"
       },
@@ -2214,6 +2273,20 @@
         "relevanceReason": "多肽结构/发现方法、实验、临床或CMC直接相关。"
       },
       {
+        "id": "dcflow-2026",
+        "title": "DC-Flow: Target-Conditioned Cyclic Peptide Design via Delayed-Coupling Flow Matching",
+        "url": "https://arxiv.org/abs/2610.15391",
+        "kind": "paper",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-11",
+        "readScope": "arXiv v1摘要、§3–4、Table2/10/13及Appendix H；TL1A–DcR3设计任务和计算评价。12靶点基准逐项身份尚未全部映射。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。",
+        "documentGroup": "arxiv:2610.15391",
+        "doi": "10.48550/arXiv.2610.15391"
+      },
+      {
         "id": "enl-hybrid2025",
         "title": "Efficient Synthesis of Enlicitide Chloride through Convergent Solution-Phase and Hybrid Solution–Solid-Phase Strategies",
         "url": "https://doi.org/10.1021/prechem.5c00107",
@@ -2656,6 +2729,18 @@
         "relevanceReason": "多肽资产/合作直接相关的一手公开披露。"
       },
       {
+        "id": "lilly-retatrutide-transcend2-20261028",
+        "title": "Retatrutide · TRANSCEND-T2D-2三期头对头结果",
+        "url": "https://investor.lilly.com/node/55186/pdf",
+        "kind": "company",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-28",
+        "readScope": "公告PDF第1–2页：疗效表、安全性、研究设计及估计目标脚注；6页文件其余产品标签未审阅。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
+      },
+      {
         "id": "luna-discovery",
         "title": "Tanada et al. · From a Hit to a Clinical KRAS Inhibitor",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37463267/",
@@ -2725,6 +2810,42 @@
         "relevanceReason": "分子身份、研究进展与商业合作的公开依据。",
         "documentGroup": "paper:mlip-rfd3-2026",
         "doi": "10.26434/chemrxiv.15009322/v1"
+      },
+      {
+        "id": "navepegritide-ema-opinion-20261016",
+        "title": "Yuviwel · CHMP推荐批准",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yuviwel",
+        "kind": "regulator",
+        "access": "full",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-16",
+        "readScope": "EMA Overview / Product details：2026-10-15意见、NPR-B机制、申报主体与拟定适应证。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
+      },
+      {
+        "id": "navepegritide-fda-20260227",
+        "title": "Yuviwel · FDA批准日期与适应证",
+        "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=673418",
+        "kind": "regulator",
+        "access": "full",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-02-27",
+        "readScope": "FDA孤儿药数据库：批准日期、申办方、适应证和独占期条目。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
+      },
+      {
+        "id": "navepegritide-fda-review-20260304",
+        "title": "Yuviwel · FDA加速批准与确证要求",
+        "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-pediatric-patients-most-common-form-dwarfism",
+        "kind": "regulator",
+        "access": "full",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-04",
+        "readScope": "FDA正文：加速批准、研究人群/剂量、52周生长速度与最终成人身高确证研究。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
       },
       {
         "id": "novo-2025-innovation",
@@ -2931,6 +3052,20 @@
         "relevanceReason": "多肽资产/合作直接相关的一手公开披露。"
       },
       {
+        "id": "pift-20261030",
+        "title": "PIFT · 肽靶界面模式引导小分子生成",
+        "url": "https://arxiv.org/abs/2610.41322",
+        "kind": "paper",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-30",
+        "readScope": "arXiv v1摘要、§3和§4.1：共享界面表示及小分子扩散/流匹配指导；未核实湿实验。",
+        "disposition": "included",
+        "relevanceReason": "可迁移的跨模态界面表示方法；生成对象为小分子，保留为方法参考。",
+        "documentGroup": "arxiv:2610.41322",
+        "doi": "10.48550/arXiv.2610.41322"
+      },
+      {
         "id": "pn943-ideal-2022",
         "title": "Protagonist PN-943 IDEAL Phase 2 topline results",
         "url": "https://www.prnewswire.com/news-releases/protagonist-therapeutics-announces-topline-data-from-phase-2-ideal-study-of-pn-943-in-ulcerative-colitis-301532339.html",
@@ -2953,6 +3088,18 @@
         "readScope": "实际读取索引中的原始摘要；未阅读全文及SI。",
         "disposition": "included",
         "relevanceReason": "多肽结构/发现方法、实验、临床或CMC直接相关。"
+      },
+      {
+        "id": "processa-generian-20261029",
+        "title": "Processa–Generian · FcRn口服环肽研究合作与排他选择权",
+        "url": "https://www.sec.gov/Archives/edgar/data/1533743/000114036126041116/ef20084530_ex99-1.htm",
+        "kind": "company",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "readScope": "SEC Exhibit99.1：Pipeline Expansion Through Research Collaboration及项目范围；未取得协议附件。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
       },
       {
         "id": "ptgx-10k-2024",
@@ -3151,11 +3298,35 @@
         "url": "https://clinicaltrials.gov/study/NCT07765628",
         "kind": "registry",
         "access": "full",
-        "checkedAt": "2026-10-26",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-08-14",
-        "readScope": "API v2 identification/status/design/interventions；估计日期与状态按登记版本保留",
+        "readScope": "ClinicalTrials.gov v2完整登记JSON；最新公开版本2026-08-14；核对状态、实际/预计启动、分期及干预。",
         "disposition": "included",
         "relevanceReason": "公司、资产与专利关联资料。"
+      },
+      {
+        "id": "registry-NCT07792928",
+        "title": "NCT07792928 · A Study of HCXT-2001 Tablets and HCXT-2001 Tablets(A) in Healthy Adults",
+        "url": "https://clinicaltrials.gov/study/NCT07792928",
+        "kind": "registry",
+        "access": "full",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-28",
+        "readScope": "v2完整登记JSON；最新公开版本2026-10-13；核对状态、实际/预计启动、分期及干预。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
+      },
+      {
+        "id": "registry-NCT07896915",
+        "title": "NCT07896915 · A Study to Evaluate the Pharmacokinetic Characteristics of HS-20118 Under Different Dosing Conditions in Healthy Participants",
+        "url": "https://clinicaltrials.gov/study/NCT07896915",
+        "kind": "registry",
+        "access": "full",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-27",
+        "readScope": "v2完整登记JSON；最新公开版本2026-10-27；核对状态、实际/预计启动、分期及干预。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
       },
       {
         "id": "rfpeptides-2025",
@@ -3206,6 +3377,42 @@
         "readScope": "公告正文中的资产机制、合作范围、签约时阶段和财务段落；未逐条读取全部附件。",
         "disposition": "included",
         "relevanceReason": "多肽资产/合作直接相关的一手公开披露。"
+      },
+      {
+        "id": "samsung-polypeptide-announcement-20260720",
+        "title": "Samsung · PolyPeptide现金收购要约",
+        "url": "https://samsungbiologics.com/media/company-news/samsung-biologics-announces-all-cash-offer-to-acquire-polypeptide",
+        "kind": "company",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-20",
+        "readScope": "原始公告的报价、交易条件、扩展多模态CDMO动机及拟议时间表；未审阅完整预公告附件。",
+        "disposition": "included",
+        "relevanceReason": "多肽API制造公司的收购要约。"
+      },
+      {
+        "id": "samsung-polypeptide-offer-20260831",
+        "title": "Samsung · PolyPeptide公开要约条款",
+        "url": "https://samsungbiologics.com/media/company-news/samsung-biologics-publishes-prospectus-for-polypeptide-public-tender-offer",
+        "kind": "company",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-31",
+        "readScope": "公司公告正文：正式要约方、每股报价、隐含股权价值、条件及后续退市安排；要约书附件未审阅。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
+      },
+      {
+        "id": "samsung-polypeptide-result-20261102",
+        "title": "PolyPeptide · 要约临时结果与交割延期",
+        "url": "https://samsungbiologics.com/media/company-news/samsung-biologics-publishes-provisional-end-result-for-polypeptide-tender-offer-with-97dot99",
+        "kind": "company",
+        "access": "partial",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "readScope": "公告正文：临时结果、剩余条件、交割延期、后续强制收购与退市意向及正式要约方说明。",
+        "disposition": "included",
+        "relevanceReason": "公开多肽研发、方法或产业进展。"
       },
       {
         "id": "sobi-royalty-2025",
@@ -3559,6 +3766,26 @@
         ],
         "origin": "unknown",
         "basis": "publication"
+      },
+      {
+        "id": "baseline-navepegritide",
+        "name": "Navepegritide / TransCon CNP",
+        "description": "持续释放CNP的长效前药项目，用于软骨发育不全。",
+        "targetIds": [
+          "npr2"
+        ],
+        "sourceIds": [
+          "navepegritide-fda-20260227",
+          "navepegritide-fda-review-20260304",
+          "navepegritide-ema-opinion-20261016"
+        ],
+        "companyIds": [
+          "ascendis-growth"
+        ],
+        "origin": "natural-derived",
+        "basis": "confirmed-lineage",
+        "researchFocus": "development",
+        "researchFocusNote": "FDA监管登记及EMA申报记录支持具名药品身份。"
       },
       {
         "id": "baseline-nuzefatide-pevedotin",
@@ -4943,6 +5170,22 @@
         "researchFocusNote": "论文研究/方法验证归档，不凭论文数或动物结果推定临床研发项目。"
       },
       {
+        "id": "study-dcflow-tl1a",
+        "name": "DC-Flow · TL1A三聚体环肽设计",
+        "description": "在TL1A–DcR3界面设计12残基环肽；附录H报告计算结构指标，结合及竞争实验待开展。",
+        "targetIds": [
+          "tnfsf15"
+        ],
+        "sourceIds": [
+          "dcflow-2026"
+        ],
+        "companyIds": [],
+        "origin": "computational",
+        "basis": "publication",
+        "researchFocus": "method-validation",
+        "researchFocusNote": "Appendix H为计算基准与结构置信度评价，未报告独立研发候选提名。"
+      },
+      {
         "id": "study-glp1-proteinmpnn-glp1r",
         "name": "ProteinMPNN · GLP1RA",
         "description": "保留关键位点并重设计序列，结合体外筛选与动物研究。D13/D41为研究编号；SPR使用GST融合样品，cAMP/PK研究使用游离脂肪酸修饰肽。",
@@ -5949,7 +6192,7 @@
         "origin": "screening",
         "stage": "approved",
         "status": "unknown",
-        "asOf": "2026-10-26",
+        "asOf": "2026-11-03",
         "modality": "macrocyclic-peptide",
         "recordLevel": "molecule",
         "sequence": null,
@@ -6230,7 +6473,8 @@
         ],
         "seriesId": "il23r-pepstar",
         "sourceIds": [
-          "il23r-gilead"
+          "il23r-gilead",
+          "registry-NCT07792928"
         ],
         "companyIds": [
           "pepstar"
@@ -6238,7 +6482,7 @@
         "origin": "unknown",
         "stage": "phase1",
         "status": "active",
-        "asOf": "2026-10-26",
+        "asOf": "2026-11-03",
         "modality": "macrocyclic-peptide",
         "recordLevel": "molecule",
         "sequence": null,
@@ -6336,7 +6580,8 @@
           "hansoh-sid2026",
           "registry-NCT07033234",
           "registry-NCT07765628",
-          "avere-s4"
+          "avere-s4",
+          "registry-NCT07896915"
         ],
         "companyIds": [
           "hansoh",
@@ -6345,7 +6590,7 @@
         "origin": "unknown",
         "stage": "phase1",
         "status": "active",
-        "asOf": "2026-10-26",
+        "asOf": "2026-11-03",
         "modality": "macrocyclic-peptide",
         "recordLevel": "molecule",
         "sequence": null,
@@ -6919,6 +7164,40 @@
         ],
         "trackingRole": "program",
         "trackingRoleNote": "原始登记、监管或开发方资料支持具名临床/注册研发项目。"
+      },
+      {
+        "id": "navepegritide",
+        "name": "Navepegritide / Yuviwel",
+        "aliases": [
+          "TransCon CNP"
+        ],
+        "description": "每周一次皮下注射的CNP前药；美国加速批准用于2岁及以上、骨骺未闭合的软骨发育不全患儿。",
+        "targetIds": [
+          "npr2"
+        ],
+        "seriesId": "baseline-navepegritide",
+        "sourceIds": [
+          "navepegritide-fda-20260227",
+          "navepegritide-fda-review-20260304",
+          "navepegritide-ema-opinion-20261016"
+        ],
+        "companyIds": [
+          "ascendis-growth"
+        ],
+        "origin": "natural-derived",
+        "stage": "approved",
+        "status": "unknown",
+        "asOf": "2026-11-03",
+        "modality": "peptide-conjugate",
+        "recordLevel": "molecule",
+        "sequence": null,
+        "sequenceNote": "完整序列、连接子及载体结构待原始化学资料核对。",
+        "specificity": "释放的CNP激动NPR-B / NPR2。",
+        "stageEvidenceIds": [
+          "navepegritide-fda-approval-20260227"
+        ],
+        "trackingRole": "program",
+        "trackingRoleNote": "navepegritide-fda-20260227 FDA Marketing approved条目确认具名药品及2026-02-27批准。"
       },
       {
         "id": "nuzefatide-pevedotin",
@@ -9723,7 +10002,7 @@
         "aliases": [
           "LY3437943"
         ],
-        "description": "单一分子的GIP/GLP-1/GCGR三激动肽；截至2026年9月FAQ处于III期且尚未获批。",
+        "description": "GIP/GLP-1/GCGR三激动肽；三期TRANSCEND-T2D-2于2026-10-28报告80周头对头结果。",
         "targetIds": [
           "glp1r",
           "gipr",
@@ -9731,7 +10010,8 @@
         ],
         "seriesId": "baseline-retatrutide",
         "sourceIds": [
-          "lilly-retatrutide-2026"
+          "lilly-retatrutide-2026",
+          "lilly-retatrutide-transcend2-20261028"
         ],
         "companyIds": [
           "lilly"
@@ -9739,17 +10019,18 @@
         "origin": "unknown",
         "stage": "phase3",
         "status": "unknown",
-        "asOf": "2026-10-26",
+        "asOf": "2026-11-03",
         "modality": "peptide",
         "recordLevel": "molecule",
         "sequence": null,
         "sequenceNote": "序列及结构修饰待论文、SI或专利实施例核实。",
-        "specificity": "单一分子的GIP/GLP-1/GCGR三激动肽；截至2026年9月FAQ处于III期且尚未获批。",
+        "specificity": "GIPR、GLP1R、GCGR三受体激动剂。",
         "stageEvidenceIds": [
-          "baseline-stage-retatrutide"
+          "baseline-stage-retatrutide",
+          "retatrutide-transcend2-20261028"
         ],
         "trackingRole": "program",
-        "trackingRoleNote": "原始登记、监管或开发方资料支持具名临床/注册研发项目。"
+        "trackingRoleNote": "具名开发项目；lilly-retatrutide-transcend2-20261028 PDF第2页列明三期项目及NCT06260722。"
       },
       {
         "id": "rfp-gab-d1",
@@ -14636,6 +14917,62 @@
         "validationLevel": "computational-only"
       },
       {
+        "id": "navepegritide-chmp-20261015",
+        "title": "Yuviwel · CHMP积极意见",
+        "summary": "CHMP于2026-10-15建议授予上市许可，申请人为Ascendis Pharma Growth Disorders A/S；欧盟委员会最终授权待确认。",
+        "sourceId": "navepegritide-ema-opinion-20261016",
+        "locator": "Overview / Opinion adopted / Opinion status",
+        "moleculeIds": [
+          "navepegritide"
+        ],
+        "seriesIds": [
+          "baseline-navepegritide"
+        ],
+        "date": "2026-10-15",
+        "line": "regulatory",
+        "verification": "reviewed",
+        "outcome": "reported",
+        "region": "EU",
+        "indication": "2岁及以上骨骺未闭合的软骨发育不全患儿"
+      },
+      {
+        "id": "navepegritide-confirmatory-height",
+        "title": "Yuviwel · 成人最终身高确证研究",
+        "summary": "FDA加速批准基于年化生长速度改善；确证研究继续验证最终成人身高。关键研究84人，52周相对安慰剂生长速度增加约1.5 cm/年。",
+        "sourceId": "navepegritide-fda-review-20260304",
+        "locator": "开头加速批准说明及Data Supporting Yuviwel",
+        "moleculeIds": [
+          "navepegritide"
+        ],
+        "seriesIds": [
+          "baseline-navepegritide"
+        ],
+        "date": "2026-03-04",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
+        "id": "navepegritide-fda-approval-20260227",
+        "title": "Yuviwel · 美国加速批准",
+        "summary": "FDA记录批准日期为2026-02-27；适应证为2岁及以上骨骺未闭合的软骨发育不全患儿。",
+        "sourceId": "navepegritide-fda-20260227",
+        "locator": "Marketing approved / Approved Labeled Indication",
+        "moleculeIds": [
+          "navepegritide"
+        ],
+        "seriesIds": [
+          "baseline-navepegritide"
+        ],
+        "date": "2026-02-27",
+        "line": "regulatory",
+        "verification": "reviewed",
+        "outcome": "reported",
+        "region": "US",
+        "indication": "2岁及以上骨骺未闭合的软骨发育不全患儿",
+        "stageClaim": "approved"
+      },
+      {
         "id": "p4-assay",
         "title": "P4 · 计算设计并报告实验验证",
         "summary": "摘要报告 LSTM 生成、GRU 分类和 MD 后筛出 P4，并经实验验证抑制 IL23R/IL23 作用。IC50 的具体实验与条件待正文核查。",
@@ -16914,6 +17251,26 @@
         "stageClaim": "phase2"
       },
       {
+        "id": "processa-generian-collaboration-20261029",
+        "title": "FcRn · 口服大环肽合作与选择权",
+        "summary": "Processa披露与Generian签订研究合作及排他选择权协议，推进口服大环肽FcRn拮抗项目，拟用于IgG介导自身免疫病。候选身份、实验与财务条款待披露。",
+        "sourceId": "processa-generian-20261029",
+        "locator": "Exhibit99.1第2页 Pipeline Expansion Through Research Collaboration",
+        "moleculeIds": [],
+        "seriesIds": [],
+        "companyIds": [
+          "generian",
+          "processa"
+        ],
+        "dealIds": [
+          "generian-processa-fcrn-2026"
+        ],
+        "date": "2026-10-29",
+        "line": "business",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
         "id": "ptg200-phase2",
         "title": "克罗恩病 · 实际临床启动",
         "summary": "NCT04102111 登记的实际研究开始日期；研究预计完成日不计为已经完成。",
@@ -17013,6 +17370,84 @@
         "stageClaim": "phase1",
         "statusClaim": "active",
         "statusAsOf": "2026-10-23"
+      },
+      {
+        "id": "registry-review-nct07765628-20261103",
+        "title": "HS-20118 · 二期登记尚未招募",
+        "summary": "2026-08-14版本为NOT_YET_RECRUITING；二期及启动日均为登记计划，实际启动待确认。",
+        "sourceId": "registry-NCT07765628",
+        "locator": "protocolSection.statusModule / designModule / armsInterventionsModule；lastUpdatePostDate=2026-08-14",
+        "moleculeIds": [
+          "hs20118"
+        ],
+        "seriesIds": [],
+        "date": "2026-08-14",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
+        "id": "registry-review-nct07792928-20261103",
+        "title": "HCXT-2001 · 健康成人一期登记",
+        "summary": "HCXT-2001片及片(A)健康成人一期登记，2026-10-13版本为NOT_YET_RECRUITING；2026-10-14启动日为预计值。",
+        "sourceId": "registry-NCT07792928",
+        "locator": "protocolSection.statusModule / designModule / armsInterventionsModule；lastUpdatePostDate=2026-10-13",
+        "moleculeIds": [
+          "hcxt2001"
+        ],
+        "seriesIds": [],
+        "date": "2026-10-13",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
+        "id": "registry-review-nct07821944-20261103",
+        "title": "Enlicitide · 印度三期登记招募中",
+        "summary": "2026-11-02登记为RECRUITING；印度高脂血症三期，实际启动2026-10-15，预计150人，口服20 mg每日一次对照安慰剂，24周LDL-C及安全性评价。",
+        "sourceId": "ctgov-nct07821944",
+        "locator": "protocolSection.statusModule / designModule / armsInterventionsModule；lastUpdatePostDate=2026-11-02",
+        "moleculeIds": [
+          "enlicitide"
+        ],
+        "seriesIds": [],
+        "date": "2026-11-02",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
+        "id": "registry-review-nct07896915-20261103",
+        "title": "HS-20118 · 一期给药条件PK研究",
+        "summary": "2026-10-27公开的一期给药条件PK研究，登记为ACTIVE_NOT_RECRUITING，实际启动2026-08-03。",
+        "sourceId": "registry-NCT07896915",
+        "locator": "protocolSection.statusModule / designModule / armsInterventionsModule；lastUpdatePostDate=2026-10-27",
+        "moleculeIds": [
+          "hs20118"
+        ],
+        "seriesIds": [],
+        "date": "2026-10-27",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
+        "id": "retatrutide-transcend2-20261028",
+        "title": "Retatrutide · 三期对照Ozempic 2 mg",
+        "summary": "1298名成人2型糖尿病患者，随机开放标签研究，80周疗效估计目标下：9/12 mg组HbA1c均下降2.2个百分点，对照下降1.8；体重下降19.5%/20.9%，对照9.4%。不良事件停药率4.8%/7.9%，对照2.7%。9 mg的HbA1c优效性为名义显著；12 mg优效性经过多重性控制。详细结果待会议及期刊发表。",
+        "sourceId": "lilly-retatrutide-transcend2-20261028",
+        "locator": "PDF第1页疗效表/安全性；第2页About TRANSCEND-T2D-2及脚注1–2",
+        "moleculeIds": [
+          "retatrutide"
+        ],
+        "seriesIds": [
+          "baseline-retatrutide"
+        ],
+        "date": "2026-10-28",
+        "line": "clinical",
+        "verification": "reviewed",
+        "outcome": "reported",
+        "stageClaim": "phase3"
       },
       {
         "id": "rfp-gab-d1-selection",
@@ -18771,6 +19206,27 @@
         "validationLevel": "in-vitro"
       },
       {
+        "id": "samsung-polypeptide-tender-result-20261102",
+        "title": "PolyPeptide · 临时要约结果，交割延期",
+        "summary": "2026-11-02临时结果：有效应约32,350,302股，占已发行股本97.66%；拟于11月5日发布最终结果。监管条件尚待满足，交割预期为2026年末或2027Q1。",
+        "sourceId": "samsung-polypeptide-result-20261102",
+        "locator": "正文 provisional figures / settlement postponed 段",
+        "moleculeIds": [],
+        "seriesIds": [],
+        "companyIds": [
+          "samsung-biologics",
+          "samsung-peptide",
+          "polypeptide"
+        ],
+        "dealIds": [
+          "samsung-polypeptide-acquisition-2026"
+        ],
+        "date": "2026-11-02",
+        "line": "business",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
         "id": "study-afcyc-keap1-summary",
         "title": "AfCycDesign · keap1研究关联",
         "summary": "环位置编码、骨架幻觉及motif grafting；MDM2与KEAP1均有生化验证，部分有晶体结构。结构预测准确不等同所有设计均结合。",
@@ -18913,6 +19369,22 @@
         "verification": "reviewed",
         "outcome": "reported",
         "validationLevel": "in-vitro"
+      },
+      {
+        "id": "study-dcflow-tl1a-summary",
+        "title": "TL1A · 环肽设计的计算结构评价",
+        "summary": "DC-Flow先生成骨架，再耦合序列和侧链，并以搜索分配推理预算。附录H测试12残基环肽占据三聚体TL1A的DcR3结合面，报告结构置信度改善；功能阻断待结合与竞争实验确认。",
+        "sourceId": "dcflow-2026",
+        "locator": "§3；Appendix H / Table15",
+        "moleculeIds": [],
+        "seriesIds": [
+          "study-dcflow-tl1a"
+        ],
+        "date": "2026-10-11",
+        "line": "research",
+        "verification": "reviewed",
+        "outcome": "reported",
+        "validationLevel": "computational-only"
       },
       {
         "id": "study-glp1-proteinmpnn-glp1r-summary",
@@ -19748,6 +20220,37 @@
         "financialNotes": "八项目/平台整体首付12亿美元；开发和监管里程碑上限35亿美元，另有商业销售里程碑。交割进展与完整金额待核实。"
       },
       {
+        "id": "generian-processa-fcrn-2026",
+        "name": "Generian ↔ Processa · 口服环肽FcRn合作与排他选择权",
+        "fromCompanyId": "generian",
+        "toCompanyId": "processa",
+        "sourceIds": [
+          "processa-generian-20261029"
+        ],
+        "targetIds": [
+          "fcgrt"
+        ],
+        "moleculeIds": [],
+        "seriesIds": [],
+        "date": null,
+        "announcedAt": "2026-10-29",
+        "eventKind": "platform",
+        "stageAtSigning": "研究合作；候选代号、实验数据及具体阶段未披露",
+        "rationale": {
+          "kind": "official",
+          "text": "开发用于IgG介导自身免疫疾病的口服替代疗法。"
+        },
+        "locator": "Exhibit99.1第2页 Pipeline Expansion Through Research Collaboration",
+        "rights": "研究合作及排他选择权协议；选择权行使、具体许可范围和地域待披露。",
+        "contributions": "双方推进口服大环肽FcRn拮抗项目；详细研发责任待披露。",
+        "upfront": null,
+        "paid": null,
+        "potentialMilestones": null,
+        "potentialTotal": null,
+        "financialSummary": "金额未披露",
+        "financialNotes": "公告披露的约2亿美元融资对应Vidya交易，FcRn合作金额未披露。"
+      },
+      {
         "id": "gilead-pepstar-2026",
         "name": "Gilead 拟收购 PepStar IL23R 项目 · 待交割",
         "fromCompanyId": "pepstar",
@@ -20220,6 +20723,38 @@
         "potentialTotal": null,
         "financialNotes": "2024-01-29收购完成；购买价2.7B、另最多400M里程碑。为公司收购价，不存为药物许可首付，也不拆分为单一多肽价值。",
         "financialScope": "公司购买价 $2.7B；另有最高 $400M 里程碑"
+      },
+      {
+        "id": "samsung-polypeptide-acquisition-2026",
+        "name": "Samsung Peptide → PolyPeptide · CDMO收购要约待交割",
+        "fromCompanyId": "polypeptide",
+        "toCompanyId": "samsung-peptide",
+        "sourceIds": [
+          "samsung-polypeptide-announcement-20260720",
+          "samsung-polypeptide-offer-20260831",
+          "samsung-polypeptide-result-20261102"
+        ],
+        "targetIds": [],
+        "moleculeIds": [],
+        "seriesIds": [],
+        "date": null,
+        "announcedAt": "2026-07-20",
+        "eventKind": "acquisition",
+        "acquisitionScope": "company",
+        "stageAtSigning": "多肽API开发制造CDMO；2026-07-20宣布公开收购要约",
+        "rationale": {
+          "kind": "official",
+          "text": "将PolyPeptide多肽制造能力和全球生产网络纳入Samsung的多模态CDMO业务。"
+        },
+        "locator": "2026-07-20原始要约公告；8月31日要约书发布；11月2日临时结果及延期段",
+        "rights": "收购PolyPeptide公开流通注册股份；交割后拟强制收购剩余少数股东并退市。2026-11-02公告将交割预期延至2026年末或2027Q1，仍须满足监管等剩余条件。",
+        "contributions": "Samsung Peptide实施现金公开要约；PolyPeptide提供多肽API研发和制造业务。",
+        "upfront": null,
+        "paid": null,
+        "potentialMilestones": null,
+        "potentialTotal": null,
+        "financialSummary": "每股CHF44.31；隐含整体股权价值约CHF14.6亿",
+        "financialNotes": "报价与隐含整体股权价值为要约口径；临时结果并非已付收购款披露。"
       },
       {
         "id": "syneron-astrazeneca-synova-2025",
@@ -21900,15 +22435,17 @@
       },
       {
         "id": "il23r-hcxt-trial",
-        "title": "HCXT-2001 登记与结构待补",
-        "reason": "公司公告证明在 I 期，尚未核对原始登记号、首例日期、人体 PK 与化学结构。",
-        "requested": "中国/国际登记原件、专利到临床代码的结构映射、后续交割公告。",
+        "title": "HCXT-2001 · 实际启动、人体PK与结构",
+        "reason": "已取得NCT07792928；2026-10-13登记仍为尚未招募，启动日为预计值。公司公告称临床阶段，实际首例、人体PK和结构映射待核实。",
+        "requested": "首例给药公告或后续实际启动登记、人体PK原始资料、专利实施例与临床代码映射及交易交割披露。",
         "reasonType": "undisclosed",
         "urls": [
-          "https://investors.gilead.com/news/news-details/2026/Gilead-to-Acquire-Investigational-Oral-IL-23R-Inhibitor-HCXT-2001-Strengthening-Its-Inflammation-Pipeline-in-IBD/default.aspx"
+          "https://investors.gilead.com/news/news-details/2026/Gilead-to-Acquire-Investigational-Oral-IL-23R-Inhibitor-HCXT-2001-Strengthening-Its-Inflammation-Pipeline-in-IBD/default.aspx",
+          "https://clinicaltrials.gov/study/NCT07792928"
         ],
         "sourceIds": [
-          "il23r-gilead"
+          "il23r-gilead",
+          "registry-NCT07792928"
         ],
         "targetIds": [
           "il23r"
@@ -22116,26 +22653,29 @@
       {
         "id": "design-outcomes-are-method-specific",
         "title": "多肽设计方法覆盖计算优化与功能筛选",
-        "asOf": "2026-10-27",
-        "coverage": "既有PD-L1方法比较，新增MLIP作者摘要/代码与CXCR4作者摘要；不作模型排名或全部计算方法综述。",
-        "summary": "MLIP/RFD3论文报告计算几何与能量改善；CXCR4的RaPID预印本报告实验筛选与细胞功能。已有PD-L1工作中，不同设计方法的实测结果也并不一致。",
-        "interpretation": "MLIP力引导可作为推理阶段的优化模块，湿实验命中率是后续验证重点。",
-        "uncertainty": "MLIP与RaPID两项研究均为预印本，涉及不同靶点与条件。MLIP以计算评价为主；CXCR4的分子编号及实验条件待全文/SI核对。",
-        "nextCheck": "复现MLIP在固定靶点、预算及对照下的生成，再用合成结合实验验证；取得CXCR4全文/SI核对命中分子、选择性和功能条件。",
+        "asOf": "2026-11-03",
+        "coverage": "PD-L1既有研究、MLIP和CXCR4摘要；DC-Flow v1指定章节与TL1A附录；PIFT v1方法与评价。资料核查截至2026-11-03。",
+        "summary": "已有PD-L1研究报告不同实测结果；CXCR4 RaPID摘要报告功能筛选。MLIP及DC-Flow以计算评价为主，DC-Flow新增TL1A三聚体界面案例；PIFT用肽靶界面指导小分子生成。",
+        "interpretation": "骨架、序列耦合与推理预算分配可作为环肽设计优化方向；跨模态界面表示也可用于构建保留相互作用的设计目标。两类方法都需要在相同靶点、预算和实验条件下验证迁移收益。",
+        "uncertainty": "DC-Flow的TL1A功能阻断尚待实验；PIFT生成对象为小分子，其对环肽设计的迁移效果未实证。计算分数、结合与细胞功能分别评价。",
+        "nextCheck": "补齐DC-Flow基准12个靶点的逐项映射，选择TL1A开展结合与竞争验证；比较相同预算下的湿实验命中。",
         "status": "active",
         "sourceIds": [
           "compute-bindcraft-peptide",
           "compute-pepmimic",
           "compute-mirror",
           "mlip-guided-rfd3-2026",
-          "cxcr4-rapid-20261022"
+          "cxcr4-rapid-20261022",
+          "dcflow-2026",
+          "pift-20261030"
         ],
         "evidenceIds": [
           "study-bindcraft-peptide-cd274-summary",
           "study-pepmimic-cd274-summary",
           "study-mirror-cd274-summary",
           "mlip-computational-findings",
-          "cxcr4-rapid-functional-2026"
+          "cxcr4-rapid-functional-2026",
+          "study-dcflow-tl1a-summary"
         ],
         "dealIds": [],
         "targetIds": [
@@ -22146,9 +22686,13 @@
           "src",
           "erbin",
           "traf2",
-          "nr3c2"
+          "nr3c2",
+          "tnfsf15"
         ],
-        "companyIds": []
+        "companyIds": [],
+        "seriesIds": [
+          "study-dcflow-tl1a"
+        ]
       },
       {
         "id": "design-to-invivo-requires-context",
@@ -22174,6 +22718,36 @@
           "glp1r"
         ],
         "companyIds": []
+      },
+      {
+        "id": "manufacturing-capacity-samsung-polypeptide",
+        "title": "Samsung拟通过收购PolyPeptide取得多肽制造能力",
+        "asOf": "2026-11-03",
+        "coverage": "Samsung于2026-07-20、08-31及11-02发布的要约公告；核查截至2026-11-03。",
+        "summary": "Samsung通过Samsung Peptide提出PolyPeptide现金收购要约，报价每股CHF44.31，隐含整体股权价值约CHF14.6亿。11月2日公布临时要约结果，交割预期延至2026年末或2027Q1。",
+        "interpretation": "该交易体现通过获取现成多肽API工艺、产能及客户项目进入多肽产业链的路径；与单个药物授权相比，应跟踪制造能力及整合进度。",
+        "uncertainty": "监管等剩余条件尚待满足，临时结果与实际交割分开；尚无交割后产能、订单或效率改善数据。",
+        "nextCheck": "核对11月5日最终要约结果、监管批准及交割；随后检查产能投入、项目组合和制造合同。",
+        "status": "active",
+        "sourceIds": [
+          "samsung-polypeptide-announcement-20260720",
+          "samsung-polypeptide-offer-20260831",
+          "samsung-polypeptide-result-20261102"
+        ],
+        "evidenceIds": [
+          "samsung-polypeptide-tender-result-20261102"
+        ],
+        "dealIds": [
+          "samsung-polypeptide-acquisition-2026"
+        ],
+        "targetIds": [],
+        "companyIds": [
+          "samsung-biologics",
+          "samsung-peptide",
+          "polypeptide"
+        ],
+        "moleculeIds": [],
+        "seriesIds": []
       }
     ]
   }
