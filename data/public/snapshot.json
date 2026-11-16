@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-03T01:22:17.306634+00:00",
-  "dataVersion": "952a063d8afa1066",
+  "publishedAt": "2026-11-16T05:16:57.971925+00:00",
+  "dataVersion": "006efaa2ea36ea54",
   "records": {
     "targets": [
       {
@@ -560,6 +560,14 @@
         "description": "ALRN-6924原公司开发方，2023年披露终止进一步开发。"
       },
       {
+        "id": "ailsynbio",
+        "name": "昂心生物 / AilsynBio Limited",
+        "aliases": [
+          "昂心生物有限公司"
+        ],
+        "description": "总部位于香港的AI药物发现公司，聚焦口服环肽，将自研AI与实验验证结合。"
+      },
+      {
         "id": "apellis",
         "name": "Apellis Pharmaceuticals, Inc.",
         "aliases": [
@@ -715,6 +723,14 @@
           "Shanghai Hansoh Biomedical Co., Ltd."
         ],
         "description": "公开 IL23R 肽专利共同申请人；与集团业务身份分开。"
+      },
+      {
+        "id": "hansoh-shanghai-healthtech",
+        "name": "翰森（上海）健康科技有限公司",
+        "aliases": [
+          "Hansoh (Shanghai) Healthtech Co., Ltd."
+        ],
+        "description": "翰森制药全资子公司，昂心生物口服环肽合作协议的签约主体。"
       },
       {
         "id": "hengrui",
@@ -2440,6 +2456,18 @@
         "readScope": "已读公开正文；未审阅未披露合同及附件。",
         "disposition": "included",
         "relevanceReason": "分子身份、研究进展与商业合作的公开依据。"
+      },
+      {
+        "id": "hansoh-ailsynbio-20261113",
+        "title": "翰森–昂心 · 口服环肽AI平台合作开发协议",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1113/2026111300947.pdf",
+        "kind": "company",
+        "access": "full",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-11-13",
+        "readScope": "港交所英文公告2页：签约主体、平台许可、项目权利、付款上限及上市规则说明。",
+        "disposition": "included",
+        "relevanceReason": "多肽发现平台许可与研发合作。"
       },
       {
         "id": "hansoh-avere-release",
@@ -12791,6 +12819,27 @@
         "stageClaim": "phase2"
       },
       {
+        "id": "ailsynbio-hansoh-agreement-20261113",
+        "title": "昂心–翰森 · 平台许可与项目开发权",
+        "summary": "2026-11-13，翰森全资子公司与昂心签订合作开发协议，使用其AI平台发现口服环肽。翰森可选择靶点、取得相应项目知识产权并主导后续开发。昂心可获最高人民币3.17亿元累计付款及个位数销售版税。",
+        "sourceId": "hansoh-ailsynbio-20261113",
+        "locator": "第1页：签约说明及Pursuant to the Agreement段",
+        "moleculeIds": [],
+        "seriesIds": [],
+        "companyIds": [
+          "ailsynbio",
+          "hansoh-shanghai-healthtech",
+          "hansoh"
+        ],
+        "dealIds": [
+          "ailsynbio-hansoh-platform-2026"
+        ],
+        "date": "2026-11-13",
+        "line": "business",
+        "verification": "reviewed",
+        "outcome": "reported"
+      },
+      {
         "id": "alrn6924-company-stop",
         "title": "ALRN-6924 · Aileron终止后续开发",
         "summary": "2023年10-K subsequent events明确2月21日宣布终止乳腺癌Ib期及后续公司开发。此为公司项目状态；不否定其他研究者后续发表既有试验或新临床前研究。",
@@ -19963,6 +20012,38 @@
     ],
     "deals": [
       {
+        "id": "ailsynbio-hansoh-platform-2026",
+        "name": "昂心 → 翰森 · AI口服环肽发现合作",
+        "fromCompanyId": "ailsynbio",
+        "toCompanyId": "hansoh-shanghai-healthtech",
+        "sourceIds": [
+          "hansoh-ailsynbio-20261113"
+        ],
+        "targetIds": [],
+        "moleculeIds": [],
+        "seriesIds": [],
+        "date": "2026-11-13",
+        "announcedAt": "2026-11-13",
+        "eventKind": "platform",
+        "stageAtSigning": "口服环肽发现；具体靶点、候选分子与项目数量未披露",
+        "rationale": {
+          "kind": "official",
+          "text": "利用昂心AI平台发现新型口服环肽候选药物。"
+        },
+        "locator": "公告第1页 Agreement条款段落",
+        "rights": "翰森在协议范围内使用昂心AI平台，并有权取得相应项目知识产权。地域与排他性条款未披露。",
+        "contributions": "昂心提供AI平台许可；翰森选择靶点、取得相应项目知识产权并主导后续开发。",
+        "upfront": null,
+        "paid": null,
+        "potentialMilestones": null,
+        "potentialTotal": {
+          "value": 317000000,
+          "currency": "CNY"
+        },
+        "financialSummary": "累计付款最高人民币3.17亿元，另加个位数净销售额版税",
+        "financialNotes": "首付款、里程碑拆分与已支付金额未披露。"
+      },
+      {
         "id": "apellis-sobi-pegcetacoplan-2020",
         "name": "Apellis → Sobi · 全身Pegcetacoplan合作",
         "fromCompanyId": "apellis",
@@ -21016,6 +21097,31 @@
       }
     ],
     "gaps": [
+      {
+        "id": "ailsynbio-hansoh-history-and-scope",
+        "title": "昂心–翰森 · 早期合作与项目范围",
+        "reason": "公告未说明双方首次接触或合作时间，也未披露具体靶点、候选代号及项目数量。完整股东与人员历史尚未核实。",
+        "requested": "双方更早的具名合作披露、项目起始记录、股东与人员任职资料，以及协议项目范围和后续候选披露。",
+        "reasonType": "undisclosed",
+        "urls": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1113/2026111300947.pdf"
+        ],
+        "sourceIds": [
+          "hansoh-ailsynbio-20261113"
+        ],
+        "targetIds": [],
+        "moleculeIds": [],
+        "seriesIds": [],
+        "companyIds": [
+          "ailsynbio",
+          "hansoh-shanghai-healthtech",
+          "hansoh"
+        ],
+        "dealIds": [
+          "ailsynbio-hansoh-platform-2026"
+        ],
+        "status": "needs-material"
+      },
       {
         "id": "enl-cmc-fulltext",
         "title": "Enlicitide 工艺正文、SI 与勘误",
