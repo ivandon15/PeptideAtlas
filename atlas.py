@@ -53,6 +53,7 @@ def main():
                 "peptide-company-research",
                 "peptide-intelligence-synthesis",
                 "peptide-evidence-update",
+                "cyclic-peptide-target-assessment",
             )
         ]
     elif a.command == "plan":

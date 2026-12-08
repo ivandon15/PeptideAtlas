@@ -49,8 +49,11 @@ ATLAS_PYTHON=.venv/bin/python npm start
 | [公司合作调研](.agents/skills/peptide-company-research/SKILL.md) | 多肽公司、资产及平台合作、权利、支付与履行 |
 | [情报综合](.agents/skills/peptide-intelligence-synthesis/SKILL.md) | 根据已核实事实形成带依据、限制和验证问题的观察 |
 | [补充材料核验](.agents/skills/peptide-evidence-update/SKILL.md) | 核验用户提供的链接、文字或文件，修订事实和原问题 |
+| [环肽立项评估](.agents/skills/cyclic-peptide-target-assessment/SKILL.md) | 比较候选靶点，评估指定适应证下的产品优势与可行性，提出 90 天验证计划 |
 
-四个流程共用一份数据库。网页“重新读取”只加载数据库；不会启动联网调研、定时任务或 Codex。Jev 尚未接入。操作约束见 [AGENTS.md](AGENTS.md)及[共享数据协议](.agents/references/research-contract.md)。
+例如：“比较 IL-17A 和 IL-23R 在银屑病中的环肽立项优先级，复用 Atlas 已核实的资料。”
+
+各流程共用一份数据库。网页“重新读取”只加载数据库；不会启动联网调研、定时任务或 Codex。Jev 尚未接入。操作约束见 [AGENTS.md](AGENTS.md)及[共享数据协议](.agents/references/research-contract.md)。
 
 ## 一起维护
 

@@ -1,6 +1,6 @@
 # Peptide Atlas
 
-项目追踪公开多肽世界的技术、分子、演变及商业关系，不是内部实验管理。四个skill分别负责：
+项目追踪公开多肽世界的技术、分子、演变及商业关系，不是内部实验管理。研究入口如下：
 
 | 用户请求 | skill入口 | 主要产出 |
 | --- | --- | --- |
@@ -8,8 +8,9 @@
 | 多肽公司、资产/平台合作、投资及履行 | [.agents/skills/peptide-company-research/SKILL.md](.agents/skills/peptide-company-research/SKILL.md) | 公司、交易和商业证据 |
 | 当前方向、历史变化、可迁移技术与机会假设 | [.agents/skills/peptide-intelligence-synthesis/SKILL.md](.agents/skills/peptide-intelligence-synthesis/SKILL.md) | 带引用和限制的observations |
 | 用户补链接/文字/文件、纠错、解决或归档问题 | [.agents/skills/peptide-evidence-update/SKILL.md](.agents/skills/peptide-evidence-update/SKILL.md) | 核验、原子修订事实和问题状态 |
+| 环肽筛靶、候选排序、单靶立项或 90 天验证 | [环肽立项评估](.agents/skills/cyclic-peptide-target-assessment/SKILL.md) | 按适应证形成候选排序或立项报告 |
 
-共用 [.agents/references/research-contract.md](.agents/references/research-contract.md)、稳定ID和同一SQLite，不维护四套事实。可以单用；综合调查按范围联用前两项再做综合，用户补材料先核验，必要时修订受影响观察。交接提供当前revision、受影响ID、来源/定位、已确认/未知及所需下一步，不反复跑全专题。skill由当前Codex执行，网页只负责读取、过滤、可视化，以及显式上传/归档写入；“重新读取”不启动研究。
+共用 [.agents/references/research-contract.md](.agents/references/research-contract.md)、稳定ID和同一SQLite，复用已核实的事实。立项评估先按靶点及适应证读取已有分子、来源和未决问题，再按缺口调用靶点或公司调研。立项判断与验证计划交付在报告中，新增可核实事实按共享协议入库。可以单用；综合调查按范围联用前两项再做综合，用户补材料先核验，必要时修订受影响观察。交接提供当前revision、受影响ID、来源/定位、已确认/未知及所需下一步，不反复跑全专题。skill由当前Codex执行，网页只负责读取、过滤、可视化，以及显式上传/归档写入；“重新读取”不启动研究。
 
 - 数据从重新调研的原始资料产生。旧 XLSX 仅作方法与质量参考；不照搬，不限定 23 个靶点。
 - 所有事实写入走 `python3 atlas.py commit`，保留来源、定位、修订历史。不直接改 `.data/atlas.sqlite3`。

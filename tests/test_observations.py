@@ -139,11 +139,12 @@ class ObservationTests(unittest.TestCase):
         with self.assertRaisesRegex(Invalid, "不能声明分子阶段"):
             self.commit({"evidence": [e]})
 
-    def test_four_skill_entries_are_portable_and_discoverable(self):
+    def test_skill_entries_are_portable_and_discoverable(self):
         root = Path(__file__).resolve().parents[1]
         entries = json.loads(
             subprocess.check_output([sys.executable, str(root / "atlas.py"), "skills"], cwd=root)
         )
-        self.assertEqual(len(entries), 4)
+        self.assertEqual(len(entries), 5)
+        self.assertIn("cyclic-peptide-target-assessment", [item["name"] for item in entries])
         for item in entries:
             self.assertTrue((root / item["entry"]).is_file())
